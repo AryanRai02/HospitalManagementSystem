@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Appointment module rules enforced by this handler:
  * - rejects appointments dated in the past
  * - blocks a second appointment for the same doctor and slot
