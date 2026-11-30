@@ -1,3 +1,11 @@
+﻿/**
+ * Appointment module rules enforced by this handler:
+ * - rejects appointments dated in the past
+ * - blocks a second appointment for the same doctor and slot
+ * - creates a "Confirm appointment with patient by phone" task
+ * - decreases the doctor's workload counter on cancel or delete
+ * Doctor workload increases are handled by the Doctor Workload flow.
+ */
 public with sharing class AppointmentTriggerHandler {
 
     private static final String STATUS_CANCELLED = 'Cancelled';
